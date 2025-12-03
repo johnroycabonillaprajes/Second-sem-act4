@@ -1,0 +1,62 @@
+
+ h4{
+    color: rgb(241, 71, 71);
+ }
+#haha{
+    color: red;
+}
+.bold{
+    color: rgb(168, 29, 29);
+}
+
+.class{
+    
+    border: 5px solid red;
+    height: 700px;
+    display: flex;
+    align-items:center ;
+    justify-content:flex-start ;
+    flex-direction: row;
+    gap: 20px;
+}
+.child{
+    border: 2px solid;
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+}
+.parents{
+    border: 5px solid rgba(78, 231, 48, 0.993);
+    height: 700px;
+    display: flex;
+    align-items: flex-end ;
+    flex-direction:row ;
+    justify-content:center ;
+    gap: 20px;
+}
+.class1{
+    border: 2px solid;
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+
+
+}
+.parents1{
+      border: 5px solid rgba(22, 24, 21, 0.993);
+    height: 700px;
+    display: flex;
+    align-items: center ;
+    flex-direction:column ;
+    justify-content: center;
+    gap: 500px;
+}
+.class2{
+    border: 2px solid;
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+}
+
+
+
